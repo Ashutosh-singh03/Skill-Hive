@@ -1,4 +1,4 @@
-require('dotenv').config()
+
 const express = require('express')
 const connectDB = require('./config/db')
 const app = express()
@@ -8,8 +8,12 @@ const adminRouter = require('./routes/adminRouter')
 const swipeRouter = require('./routes/swipeRouter')
 const utilRouter = require('./routes/utilRouter')
 const cookieParser = require('cookie-parser')
+require('dotenv').config()
 const PORT = process.env.PORT
 const cors = require('cors')
+// dotenv.config({
+//     path:'./.env'
+// })
 
 connectDB()
 

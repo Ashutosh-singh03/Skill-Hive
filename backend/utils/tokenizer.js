@@ -6,7 +6,7 @@ function tokenize(username, email, timeInMs=3600000 * 1 ){
         process.env.SECRET_KEY, 
         {expiresIn: timeInMs}
     )
-    console.log("New token generated !")
+    
     return token
 }
 
